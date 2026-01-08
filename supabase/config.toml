@@ -1,0 +1,51 @@
+project_id = "caxbnjumtfjjpqucelgz"
+
+[functions.generate-ai-ideas]
+verify_jwt = true
+
+[functions.generate-trends-data]
+verify_jwt = true
+
+[functions.ai-assistant-chat]
+verify_jwt = true
+
+[functions.admin-delete-user]
+verify_jwt = true
+
+[functions.proposals-api]
+verify_jwt = true
+
+[functions.proposals-ai-suggest]
+verify_jwt = true
+[functions.instagram-auth-start]
+enabled = true
+verify_jwt = true
+import_map = "./functions/instagram-auth-start/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/instagram-auth-start/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/instagram-auth-start/*.html" ]
+
+[functions.instagram-auth-callback]
+enabled = true
+verify_jwt = false
+import_map = "./functions/instagram-auth-callback/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/instagram-auth-callback/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/instagram-auth-callback/*.html" ]
+
+[functions.scan-niche-trends]
+enabled = true
+verify_jwt = true
+import_map = "./functions/scan-niche-trends/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/scan-niche-trends/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/scan-niche-trends/*.html" ]
